@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-19T11:37:28Z",
+  "generated_at": "2026-12-20T11:45:24Z",
   "repos": [
     {
       "repo": "Azure/aks-desktop",
-      "approx_all_time_release_downloads": 18883,
+      "approx_all_time_release_downloads": 18968,
       "releases": [
         {
           "tag": "v0.1.0-alpha",
           "name": "v0.1.0-alpha",
           "published_at": "2025-11-19T22:51:24Z",
           "prerelease": false,
-          "download_total": 2043,
+          "download_total": 2047,
           "linux": 32,
           "mac": 715,
-          "win": 1296
+          "win": 1300
         },
         {
           "tag": "v0.2.0-alpha",
@@ -80,30 +80,30 @@
           "name": "v0.8.0",
           "published_at": "2026-06-16T20:10:42Z",
           "prerelease": false,
-          "download_total": 1521,
+          "download_total": 1525,
           "linux": 37,
           "mac": 406,
-          "win": 1078
+          "win": 1082
         },
         {
           "tag": "v0.9.0",
           "name": "v0.9.0",
           "published_at": "2026-07-17T17:48:24Z",
           "prerelease": false,
-          "download_total": 608,
+          "download_total": 609,
           "linux": 32,
           "mac": 272,
-          "win": 304
+          "win": 305
         },
         {
           "tag": "v0.9.1",
           "name": "v0.9.1",
           "published_at": "2026-07-30T17:29:43Z",
           "prerelease": false,
-          "download_total": 5650,
+          "download_total": 5663,
           "linux": 73,
           "mac": 800,
-          "win": 4777
+          "win": 4790
         },
         {
           "tag": "v0.10.0-rc1",
@@ -120,10 +120,10 @@
           "name": "v0.10.0",
           "published_at": "2026-09-24T13:41:42Z",
           "prerelease": false,
-          "download_total": 2178,
+          "download_total": 2181,
           "linux": 133,
           "mac": 751,
-          "win": 1294
+          "win": 1297
         },
         {
           "tag": "v0.11.0-rc1",
@@ -150,16 +150,16 @@
           "name": "v0.11.0",
           "published_at": "2026-11-12T17:36:05Z",
           "prerelease": false,
-          "download_total": 3093,
-          "linux": 151,
-          "mac": 1427,
-          "win": 1515
+          "download_total": 3153,
+          "linux": 152,
+          "mac": 1458,
+          "win": 1543
         }
       ]
     },
     {
       "repo": "kubernetes-sigs/headlamp",
-      "approx_all_time_release_downloads": 593237,
+      "approx_all_time_release_downloads": 593933,
       "releases": [
         {
           "tag": "v0.1.2",
@@ -506,340 +506,340 @@
           "name": "0.20.1",
           "published_at": "2023-10-05T20:30:37Z",
           "prerelease": false,
-          "download_total": 3925,
+          "download_total": 3926,
           "linux": 697,
           "mac": 848,
-          "win": 2380
+          "win": 2381
         },
         {
           "tag": "v0.21.0",
           "name": "0.21.0",
           "published_at": "2023-11-07T23:18:14Z",
           "prerelease": false,
-          "download_total": 4143,
+          "download_total": 4144,
           "linux": 417,
           "mac": 1130,
-          "win": 2596
+          "win": 2597
         },
         {
           "tag": "v0.22.0",
           "name": "0.22.0",
           "published_at": "2023-12-20T23:13:24Z",
           "prerelease": false,
-          "download_total": 5770,
+          "download_total": 5771,
           "linux": 838,
           "mac": 1537,
-          "win": 3395
+          "win": 3396
         },
         {
           "tag": "v0.23.0",
           "name": "0.23.0",
           "published_at": "2024-03-06T21:06:25Z",
           "prerelease": false,
-          "download_total": 3375,
+          "download_total": 3376,
           "linux": 479,
           "mac": 918,
-          "win": 1978
+          "win": 1979
         },
         {
           "tag": "v0.23.1",
           "name": "0.23.1",
           "published_at": "2024-03-27T13:30:04Z",
           "prerelease": false,
-          "download_total": 4171,
+          "download_total": 4172,
           "linux": 521,
           "mac": 1354,
-          "win": 2296
+          "win": 2297
         },
         {
           "tag": "v0.23.2",
           "name": "0.23.2",
           "published_at": "2024-05-02T21:50:33Z",
           "prerelease": false,
-          "download_total": 4075,
+          "download_total": 4076,
           "linux": 543,
           "mac": 1183,
-          "win": 2349
+          "win": 2350
         },
         {
           "tag": "v0.24.0",
           "name": "0.24.0",
           "published_at": "2024-05-29T23:43:22Z",
           "prerelease": false,
-          "download_total": 4788,
+          "download_total": 4789,
           "linux": 731,
           "mac": 1545,
-          "win": 2512
+          "win": 2513
         },
         {
           "tag": "v0.24.1",
           "name": "0.24.1",
           "published_at": "2024-06-27T17:45:52Z",
           "prerelease": false,
-          "download_total": 4726,
+          "download_total": 4727,
           "linux": 647,
           "mac": 1603,
-          "win": 2476
+          "win": 2477
         },
         {
           "tag": "v0.25.0",
           "name": "0.25.0",
           "published_at": "2024-07-29T21:21:48Z",
           "prerelease": false,
-          "download_total": 6267,
+          "download_total": 6268,
           "linux": 1100,
           "mac": 2393,
-          "win": 2774
+          "win": 2775
         },
         {
           "tag": "v0.25.1",
           "name": "0.25.1",
           "published_at": "2024-09-03T20:11:09Z",
           "prerelease": false,
-          "download_total": 9901,
+          "download_total": 9902,
           "linux": 1782,
           "mac": 3855,
-          "win": 4264
+          "win": 4265
         },
         {
           "tag": "v0.26.0",
           "name": "0.26.0",
           "published_at": "2024-11-06T14:57:21Z",
           "prerelease": false,
-          "download_total": 9162,
+          "download_total": 9163,
           "linux": 1343,
           "mac": 3642,
-          "win": 4177
+          "win": 4178
         },
         {
           "tag": "v0.27.0",
           "name": "0.27.0",
           "published_at": "2024-12-12T22:02:39Z",
           "prerelease": false,
-          "download_total": 9164,
+          "download_total": 9165,
           "linux": 1374,
           "mac": 3945,
-          "win": 3845
+          "win": 3846
         },
         {
           "tag": "v0.28.0",
           "name": "0.28.0",
           "published_at": "2025-01-23T18:41:55Z",
           "prerelease": false,
-          "download_total": 6403,
-          "linux": 916,
+          "download_total": 6405,
+          "linux": 917,
           "mac": 2838,
-          "win": 2649
+          "win": 2650
         },
         {
           "tag": "v0.28.1",
           "name": "0.28.1",
           "published_at": "2025-02-07T14:18:22Z",
           "prerelease": false,
-          "download_total": 7088,
+          "download_total": 7089,
           "linux": 977,
           "mac": 3171,
-          "win": 2940
+          "win": 2941
         },
         {
           "tag": "v0.29.0",
           "name": "0.29.0",
           "published_at": "2025-02-26T16:11:29Z",
           "prerelease": false,
-          "download_total": 9513,
+          "download_total": 9514,
           "linux": 1245,
           "mac": 4385,
-          "win": 3883
+          "win": 3884
         },
         {
           "tag": "v0.30.0",
           "name": "0.30.0",
           "published_at": "2025-03-27T22:50:59Z",
           "prerelease": false,
-          "download_total": 20834,
+          "download_total": 20835,
           "linux": 3154,
           "mac": 10005,
-          "win": 7675
+          "win": 7676
         },
         {
           "tag": "v0.31.0",
           "name": "0.31.0",
           "published_at": "2025-05-30T00:10:03Z",
           "prerelease": false,
-          "download_total": 7038,
+          "download_total": 7040,
           "linux": 919,
           "mac": 3905,
-          "win": 2214
+          "win": 2216
         },
         {
           "tag": "v0.31.1",
           "name": "0.31.1",
           "published_at": "2025-06-05T15:34:26Z",
           "prerelease": false,
-          "download_total": 11758,
-          "linux": 1561,
+          "download_total": 11761,
+          "linux": 1562,
           "mac": 6345,
-          "win": 3852
+          "win": 3854
         },
         {
           "tag": "v0.32.0",
           "name": "0.32.0",
           "published_at": "2025-06-26T13:18:18Z",
           "prerelease": false,
-          "download_total": 10556,
+          "download_total": 10558,
           "linux": 1236,
           "mac": 5723,
-          "win": 3597
+          "win": 3599
         },
         {
           "tag": "v0.33.0",
           "name": "0.33.0",
           "published_at": "2025-07-17T20:32:25Z",
           "prerelease": false,
-          "download_total": 9985,
-          "linux": 1453,
+          "download_total": 9988,
+          "linux": 1454,
           "mac": 4798,
-          "win": 3734
+          "win": 3736
         },
         {
           "tag": "v0.34.0",
           "name": "0.34.0",
           "published_at": "2025-07-31T13:52:34Z",
           "prerelease": false,
-          "download_total": 15967,
+          "download_total": 15969,
           "linux": 1922,
           "mac": 8508,
-          "win": 5537
+          "win": 5539
         },
         {
           "tag": "v0.35.0",
           "name": "0.35.0",
           "published_at": "2025-09-02T17:12:12Z",
           "prerelease": false,
-          "download_total": 16035,
-          "linux": 2351,
+          "download_total": 16039,
+          "linux": 2353,
           "mac": 8162,
-          "win": 5522
+          "win": 5524
         },
         {
           "tag": "v0.36.0",
           "name": "0.36.0",
           "published_at": "2025-10-02T17:07:22Z",
           "prerelease": false,
-          "download_total": 15765,
+          "download_total": 15767,
           "linux": 2434,
           "mac": 8151,
-          "win": 5180
+          "win": 5182
         },
         {
           "tag": "v0.37.0",
           "name": "0.37.0",
           "published_at": "2025-10-30T22:30:35Z",
           "prerelease": false,
-          "download_total": 9345,
+          "download_total": 9347,
           "linux": 1618,
           "mac": 4508,
-          "win": 3219
+          "win": 3221
         },
         {
           "tag": "v0.38.0",
           "name": "0.38.0",
           "published_at": "2025-11-11T19:45:10Z",
           "prerelease": false,
-          "download_total": 19242,
-          "linux": 2671,
+          "download_total": 19245,
+          "linux": 2672,
           "mac": 10193,
-          "win": 6378
+          "win": 6380
         },
         {
           "tag": "v0.39.0",
           "name": "0.39.0",
           "published_at": "2025-12-17T13:45:27Z",
           "prerelease": false,
-          "download_total": 25786,
+          "download_total": 25788,
           "linux": 4012,
           "mac": 13690,
-          "win": 8084
+          "win": 8086
         },
         {
           "tag": "v0.40.0",
           "name": "0.40.0",
           "published_at": "2026-02-05T16:58:20Z",
           "prerelease": false,
-          "download_total": 7986,
+          "download_total": 7988,
           "linux": 1303,
           "mac": 3757,
-          "win": 2926
+          "win": 2928
         },
         {
           "tag": "v0.40.1",
           "name": "0.40.1",
           "published_at": "2026-02-10T18:33:01Z",
           "prerelease": false,
-          "download_total": 26778,
+          "download_total": 26783,
           "linux": 4517,
           "mac": 14548,
-          "win": 7713
+          "win": 7718
         },
         {
           "tag": "v0.41.0",
           "name": "0.41.0",
           "published_at": "2026-03-23T19:09:16Z",
           "prerelease": false,
-          "download_total": 39374,
+          "download_total": 39379,
           "linux": 5493,
           "mac": 22931,
-          "win": 10950
+          "win": 10955
         },
         {
           "tag": "v0.42.0",
           "name": "0.42.0",
           "published_at": "2026-05-07T11:45:04Z",
           "prerelease": false,
-          "download_total": 30464,
+          "download_total": 30469,
           "linux": 2869,
           "mac": 18266,
-          "win": 9329
+          "win": 9334
         },
         {
           "tag": "v0.43.0",
           "name": "0.43.0",
           "published_at": "2026-06-16T22:41:58Z",
           "prerelease": false,
-          "download_total": 42105,
+          "download_total": 42110,
           "linux": 4820,
           "mac": 25826,
-          "win": 11459
+          "win": 11464
         },
         {
           "tag": "v0.44.0",
           "name": "0.44.0",
           "published_at": "2026-07-29T07:10:29Z",
           "prerelease": false,
-          "download_total": 31439,
+          "download_total": 31446,
           "linux": 2804,
           "mac": 20221,
-          "win": 8414
+          "win": 8421
         },
         {
           "tag": "v0.45.0",
           "name": "0.45.0",
           "published_at": "2026-08-20T23:55:46Z",
           "prerelease": false,
-          "download_total": 62352,
-          "linux": 5632,
+          "download_total": 62363,
+          "linux": 5633,
           "mac": 41249,
-          "win": 15471
+          "win": 15481
         },
         {
           "tag": "v0.46.0",
           "name": "0.46.0",
           "published_at": "2026-10-15T23:14:36Z",
           "prerelease": false,
-          "download_total": 77916,
-          "linux": 8726,
-          "mac": 48471,
-          "win": 20719
+          "download_total": 78530,
+          "linux": 8820,
+          "mac": 48859,
+          "win": 20851
         }
       ]
     }
