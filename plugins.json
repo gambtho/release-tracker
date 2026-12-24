@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:16:15Z",
+  "generated_at": "2026-12-24T13:26:18Z",
   "repos": [
     {
       "repo": "headlamp-k8s/plugins",
@@ -7,56 +7,56 @@
         {
           "plugin": "ai-assistant",
           "chart": true,
-          "approx_all_time_downloads": 213316,
+          "approx_all_time_downloads": 214522,
           "releases": [
             {
               "tag": "ai-assistant-0.1.0-alpha",
               "version": "0.1.0-alpha",
               "published_at": "2025-08-07T14:04:34Z",
               "prerelease": false,
-              "downloads": 131021
+              "downloads": 131362
             },
             {
               "tag": "ai-assistant-0.2.0-alpha",
               "version": "0.2.0-alpha",
               "published_at": "2026-03-23T09:09:15Z",
               "prerelease": false,
-              "downloads": 65471
+              "downloads": 65834
             },
             {
               "tag": "ai-assistant-0.3.0-alpha",
               "version": "0.3.0-alpha",
               "published_at": "2026-07-16T17:01:31Z",
               "prerelease": false,
-              "downloads": 4452
+              "downloads": 4479
             },
             {
               "tag": "ai-assistant-0.4.0-alpha",
               "version": "0.4.0-alpha",
               "published_at": "2026-08-25T20:21:17Z",
               "prerelease": false,
-              "downloads": 1985
+              "downloads": 1989
             },
             {
               "tag": "ai-assistant-0.4.1-alpha",
               "version": "0.4.1-alpha",
               "published_at": "2026-09-21T12:51:02Z",
               "prerelease": false,
-              "downloads": 5148
+              "downloads": 5157
             },
             {
               "tag": "ai-assistant-0.5.0-alpha",
               "version": "0.5.0-alpha",
               "published_at": "2026-11-09T15:32:02Z",
               "prerelease": false,
-              "downloads": 5239
+              "downloads": 5701
             }
           ]
         },
         {
           "plugin": "app-catalog",
           "chart": false,
-          "approx_all_time_downloads": 113872,
+          "approx_all_time_downloads": 114267,
           "releases": [
             {
               "tag": "v0.1.0",
@@ -175,49 +175,49 @@
               "version": "0.8.0",
               "published_at": "2025-12-15T16:23:55Z",
               "prerelease": false,
-              "downloads": 22021
+              "downloads": 22022
             },
             {
               "tag": "app-catalog-0.9.0",
               "version": "0.9.0",
               "published_at": "2026-06-08T14:48:27Z",
               "prerelease": false,
-              "downloads": 13139
+              "downloads": 13141
             },
             {
               "tag": "app-catalog-0.9.1",
               "version": "0.9.1",
               "published_at": "2026-07-28T09:25:03Z",
               "prerelease": false,
-              "downloads": 46601
+              "downloads": 46890
             },
             {
               "tag": "app-catalog-0.10.0",
               "version": "0.10.0",
               "published_at": "2026-12-17T00:13:33Z",
               "prerelease": false,
-              "downloads": 1125
+              "downloads": 1228
             }
           ]
         },
         {
           "plugin": "argocd",
           "chart": false,
-          "approx_all_time_downloads": 13068,
+          "approx_all_time_downloads": 13185,
           "releases": [
             {
               "tag": "argocd-0.1.0-alpha",
               "version": "0.1.0-alpha",
               "published_at": "2026-08-11T12:46:37Z",
               "prerelease": false,
-              "downloads": 13068
+              "downloads": 13185
             }
           ]
         },
         {
           "plugin": "backstage",
           "chart": false,
-          "approx_all_time_downloads": 4402,
+          "approx_all_time_downloads": 4414,
           "releases": [
             {
               "tag": "backstage-0.1.0-beta-1",
@@ -231,56 +231,56 @@
               "version": "0.1.0-beta-2",
               "published_at": "2025-10-16T13:28:12Z",
               "prerelease": false,
-              "downloads": 1735
+              "downloads": 1737
             },
             {
               "tag": "backstage-0.1.0-beta-3",
               "version": "0.1.0-beta-3",
               "published_at": "2026-06-08T06:44:12Z",
               "prerelease": false,
-              "downloads": 1795
+              "downloads": 1805
             }
           ]
         },
         {
           "plugin": "cert-manager",
           "chart": false,
-          "approx_all_time_downloads": 271270,
+          "approx_all_time_downloads": 273242,
           "releases": [
             {
               "tag": "cert-manager-0.1.0",
               "version": "0.1.0",
               "published_at": "2025-02-21T14:59:59Z",
               "prerelease": false,
-              "downloads": 188988
+              "downloads": 189315
             },
             {
               "tag": "cert-manager-0.1.1",
               "version": "0.1.1",
               "published_at": "2026-05-27T15:37:28Z",
               "prerelease": false,
-              "downloads": 82282
+              "downloads": 83927
             }
           ]
         },
         {
           "plugin": "change-logo",
           "chart": false,
-          "approx_all_time_downloads": 4471,
+          "approx_all_time_downloads": 4480,
           "releases": [
             {
               "tag": "example-change-logo-0.0.1",
               "version": "0.0.1",
               "published_at": "2024-07-24T14:22:56Z",
               "prerelease": false,
-              "downloads": 4471
+              "downloads": 4480
             }
           ]
         },
         {
           "plugin": "cluster-api",
           "chart": false,
-          "approx_all_time_downloads": 5473,
+          "approx_all_time_downloads": 5500,
           "releases": [
             {
               "tag": "cluster-api-0.1.0-alpha",
@@ -294,14 +294,14 @@
               "version": "0.2.0-beta",
               "published_at": "2026-06-05T14:42:28Z",
               "prerelease": false,
-              "downloads": 4540
+              "downloads": 4567
             }
           ]
         },
         {
           "plugin": "flux",
           "chart": false,
-          "approx_all_time_downloads": 287120,
+          "approx_all_time_downloads": 289060,
           "releases": [
             {
               "tag": "flux-0.1.0-beta-1",
@@ -322,7 +322,7 @@
               "version": "0.2.0",
               "published_at": "2025-03-26T23:35:01Z",
               "prerelease": false,
-              "downloads": 8961
+              "downloads": 8967
             },
             {
               "tag": "flux-0.3.0",
@@ -336,42 +336,42 @@
               "version": "0.4.0",
               "published_at": "2025-07-17T14:54:30Z",
               "prerelease": false,
-              "downloads": 14671
+              "downloads": 14673
             },
             {
               "tag": "flux-0.5.0",
               "version": "0.5.0",
               "published_at": "2025-10-27T12:28:30Z",
               "prerelease": false,
-              "downloads": 91026
+              "downloads": 91150
             },
             {
               "tag": "flux-0.6.0",
               "version": "0.6.0",
               "published_at": "2026-03-20T16:07:42Z",
               "prerelease": false,
-              "downloads": 83358
+              "downloads": 83471
             },
             {
               "tag": "flux-0.7.0",
               "version": "0.7.0",
               "published_at": "2026-07-30T10:57:55Z",
               "prerelease": false,
-              "downloads": 37369
+              "downloads": 37484
             },
             {
               "tag": "flux-0.8.0",
               "version": "0.8.0",
               "published_at": "2026-11-09T22:31:36Z",
               "prerelease": false,
-              "downloads": 49404
+              "downloads": 50984
             }
           ]
         },
         {
           "plugin": "karpenter",
           "chart": false,
-          "approx_all_time_downloads": 113411,
+          "approx_all_time_downloads": 113806,
           "releases": [
             {
               "tag": "karpenter-0.1.0-alpha-0",
@@ -385,21 +385,21 @@
               "version": "0.1.0",
               "published_at": "2025-08-30T07:43:45Z",
               "prerelease": false,
-              "downloads": 20120
+              "downloads": 20139
             },
             {
               "tag": "karpenter-0.2.0",
               "version": "0.2.0",
               "published_at": "2026-02-10T22:46:14Z",
               "prerelease": false,
-              "downloads": 92393
+              "downloads": 92769
             }
           ]
         },
         {
           "plugin": "keda",
           "chart": false,
-          "approx_all_time_downloads": 160591,
+          "approx_all_time_downloads": 161877,
           "releases": [
             {
               "tag": "keda-0.1.0-beta",
@@ -413,35 +413,35 @@
               "version": "0.1.1-beta",
               "published_at": "2025-07-22T11:10:22Z",
               "prerelease": false,
-              "downloads": 101862
+              "downloads": 101994
             },
             {
               "tag": "keda-0.1.2",
               "version": "0.1.2",
               "published_at": "2026-06-18T18:01:17Z",
               "prerelease": false,
-              "downloads": 58614
+              "downloads": 59768
             }
           ]
         },
         {
           "plugin": "kmesh",
           "chart": false,
-          "approx_all_time_downloads": 21,
+          "approx_all_time_downloads": 22,
           "releases": [
             {
               "tag": "kmesh-0.1.0-alpha",
               "version": "0.1.0-alpha",
               "published_at": "2026-08-25T09:19:03Z",
               "prerelease": false,
-              "downloads": 21
+              "downloads": 22
             }
           ]
         },
         {
           "plugin": "knative",
           "chart": false,
-          "approx_all_time_downloads": 7171,
+          "approx_all_time_downloads": 7181,
           "releases": [
             {
               "tag": "knative-0.2.0-alpha",
@@ -455,21 +455,21 @@
               "version": "0.3.0-beta",
               "published_at": "2026-05-28T17:29:21Z",
               "prerelease": false,
-              "downloads": 6329
+              "downloads": 6331
             },
             {
               "tag": "knative-0.4.0-beta",
               "version": "0.4.0-beta",
               "published_at": "2026-11-08T14:50:53Z",
               "prerelease": false,
-              "downloads": 481
+              "downloads": 489
             }
           ]
         },
         {
           "plugin": "kompose",
           "chart": false,
-          "approx_all_time_downloads": 10329,
+          "approx_all_time_downloads": 10380,
           "releases": [
             {
               "tag": "kompose-0.1.0-beta",
@@ -483,14 +483,14 @@
               "version": "0.1.1-beta",
               "published_at": "2025-06-25T19:28:29Z",
               "prerelease": false,
-              "downloads": 7685
+              "downloads": 7736
             }
           ]
         },
         {
           "plugin": "kro",
           "chart": false,
-          "approx_all_time_downloads": 697,
+          "approx_all_time_downloads": 704,
           "releases": [
             {
               "tag": "kro-0.1.0-alpha",
@@ -504,14 +504,14 @@
               "version": "0.2.0-alpha",
               "published_at": "2026-11-06T12:13:29Z",
               "prerelease": false,
-              "downloads": 113
+              "downloads": 120
             }
           ]
         },
         {
           "plugin": "kubeflow",
           "chart": false,
-          "approx_all_time_downloads": 2214,
+          "approx_all_time_downloads": 2215,
           "releases": [
             {
               "tag": "kubeflow-0.1.0-alpha",
@@ -525,70 +525,70 @@
               "version": "0.2.0-alpha",
               "published_at": "2026-05-13T06:33:37Z",
               "prerelease": false,
-              "downloads": 2191
+              "downloads": 2192
             }
           ]
         },
         {
           "plugin": "kueue",
           "chart": false,
-          "approx_all_time_downloads": 2407,
+          "approx_all_time_downloads": 2432,
           "releases": [
             {
               "tag": "kueue-0.1.0-alpha",
               "version": "0.1.0-alpha",
               "published_at": "2026-08-28T12:57:46Z",
               "prerelease": false,
-              "downloads": 1987
+              "downloads": 1992
             },
             {
               "tag": "kueue-0.2.0-alpha",
               "version": "0.2.0-alpha",
               "published_at": "2026-11-08T13:37:46Z",
               "prerelease": false,
-              "downloads": 420
+              "downloads": 440
             }
           ]
         },
         {
           "plugin": "kyverno",
           "chart": false,
-          "approx_all_time_downloads": 20253,
+          "approx_all_time_downloads": 20382,
           "releases": [
             {
               "tag": "kyverno-0.1.0",
               "version": "0.1.0",
               "published_at": "2026-06-21T14:31:08Z",
               "prerelease": false,
-              "downloads": 18520
+              "downloads": 18611
             },
             {
               "tag": "kyverno-0.2.0-alpha",
               "version": "0.2.0-alpha",
               "published_at": "2026-11-05T11:23:07Z",
               "prerelease": false,
-              "downloads": 1733
+              "downloads": 1771
             }
           ]
         },
         {
           "plugin": "metal3",
           "chart": false,
-          "approx_all_time_downloads": 136,
+          "approx_all_time_downloads": 139,
           "releases": [
             {
               "tag": "metal3-0.1.0-alpha",
               "version": "0.1.0-alpha",
               "published_at": "2026-08-27T07:59:23Z",
               "prerelease": false,
-              "downloads": 136
+              "downloads": 139
             }
           ]
         },
         {
           "plugin": "minikube",
           "chart": false,
-          "approx_all_time_downloads": 17942,
+          "approx_all_time_downloads": 17948,
           "releases": [
             {
               "tag": "minikube-0.1.0-alpha-1",
@@ -616,28 +616,28 @@
               "version": "0.3.0",
               "published_at": "2026-04-15T10:53:21Z",
               "prerelease": false,
-              "downloads": 16922
+              "downloads": 16928
             }
           ]
         },
         {
           "plugin": "node-readiness-controller",
           "chart": false,
-          "approx_all_time_downloads": 24,
+          "approx_all_time_downloads": 25,
           "releases": [
             {
               "tag": "node-readiness-controller-0.1.0-alpha",
               "version": "0.1.0-alpha",
               "published_at": "2026-11-08T15:24:55Z",
               "prerelease": false,
-              "downloads": 24
+              "downloads": 25
             }
           ]
         },
         {
           "plugin": "opencost",
           "chart": false,
-          "approx_all_time_downloads": 55836,
+          "approx_all_time_downloads": 55946,
           "releases": [
             {
               "tag": "opencost-0.1.0",
@@ -665,28 +665,28 @@
               "version": "0.1.3",
               "published_at": "2024-11-06T11:51:18Z",
               "prerelease": false,
-              "downloads": 55497
+              "downloads": 55607
             }
           ]
         },
         {
           "plugin": "pipecd",
           "chart": false,
-          "approx_all_time_downloads": 18,
+          "approx_all_time_downloads": 21,
           "releases": [
             {
               "tag": "pipecd-0.1.0-alpha",
               "version": "0.1.0-alpha",
               "published_at": "2026-11-24T21:18:54Z",
               "prerelease": false,
-              "downloads": 18
+              "downloads": 21
             }
           ]
         },
         {
           "plugin": "plugin-catalog",
           "chart": false,
-          "approx_all_time_downloads": 104242,
+          "approx_all_time_downloads": 104347,
           "releases": [
             {
               "tag": "plugin-catalog-0.1.0",
@@ -749,35 +749,35 @@
               "version": "0.4.3",
               "published_at": "2025-12-16T12:10:24Z",
               "prerelease": false,
-              "downloads": 22016
+              "downloads": 22019
             },
             {
               "tag": "plugin-catalog-0.4.4",
               "version": "0.4.4",
               "published_at": "2026-06-09T12:47:31Z",
               "prerelease": false,
-              "downloads": 34665
+              "downloads": 34666
             },
             {
               "tag": "plugin-catalog-0.4.5",
               "version": "0.4.5",
               "published_at": "2026-10-15T16:21:31Z",
               "prerelease": false,
-              "downloads": 23544
+              "downloads": 23549
             },
             {
               "tag": "plugin-catalog-0.5.0",
               "version": "0.5.0",
               "published_at": "2026-12-17T15:50:53Z",
               "prerelease": false,
-              "downloads": 1104
+              "downloads": 1200
             }
           ]
         },
         {
           "plugin": "prometheus",
           "chart": false,
-          "approx_all_time_downloads": 187920,
+          "approx_all_time_downloads": 188095,
           "releases": [
             {
               "tag": "v0.1.4-alpha",
@@ -889,112 +889,112 @@
               "version": "0.8.0",
               "published_at": "2025-10-01T14:07:00Z",
               "prerelease": false,
-              "downloads": 10189
+              "downloads": 10191
             },
             {
               "tag": "prometheus-0.8.1",
               "version": "0.8.1",
               "published_at": "2025-12-16T11:59:26Z",
               "prerelease": false,
-              "downloads": 3926
+              "downloads": 3927
             },
             {
               "tag": "prometheus-0.8.2",
               "version": "0.8.2",
               "published_at": "2026-02-04T16:31:30Z",
               "prerelease": false,
-              "downloads": 37919
+              "downloads": 37929
             },
             {
               "tag": "prometheus-0.9.0",
               "version": "0.9.0",
               "published_at": "2026-06-09T16:24:35Z",
               "prerelease": false,
-              "downloads": 22947
+              "downloads": 22953
             },
             {
               "tag": "prometheus-0.9.1",
               "version": "0.9.1",
               "published_at": "2026-07-28T09:23:43Z",
               "prerelease": false,
-              "downloads": 70204
+              "downloads": 70360
             }
           ]
         },
         {
           "plugin": "radius",
           "chart": false,
-          "approx_all_time_downloads": 60,
+          "approx_all_time_downloads": 62,
           "releases": [
             {
               "tag": "radius-0.1.1",
               "version": "0.1.1",
               "published_at": "2026-03-17T14:51:13Z",
               "prerelease": false,
-              "downloads": 60
+              "downloads": 62
             }
           ]
         },
         {
           "plugin": "strimzi",
           "chart": false,
-          "approx_all_time_downloads": 4523,
+          "approx_all_time_downloads": 4549,
           "releases": [
             {
               "tag": "strimzi-0.4.0-alpha",
               "version": "0.4.0-alpha",
               "published_at": "2026-04-13T20:48:48Z",
               "prerelease": false,
-              "downloads": 1423
+              "downloads": 1424
             },
             {
               "tag": "strimzi-0.5.0-beta",
               "version": "0.5.0-beta",
               "published_at": "2026-07-30T13:50:03Z",
               "prerelease": false,
-              "downloads": 3100
+              "downloads": 3125
             }
           ]
         },
         {
           "plugin": "tinkerbell",
           "chart": false,
-          "approx_all_time_downloads": 111,
+          "approx_all_time_downloads": 117,
           "releases": [
             {
               "tag": "tinkerbell-0.1.0-alpha",
               "version": "0.1.0-alpha",
               "published_at": "2026-08-21T16:02:13Z",
               "prerelease": false,
-              "downloads": 111
+              "downloads": 117
             }
           ]
         },
         {
           "plugin": "velero",
           "chart": false,
-          "approx_all_time_downloads": 473,
+          "approx_all_time_downloads": 491,
           "releases": [
             {
               "tag": "velero-0.1.0-alpha",
               "version": "0.1.0-alpha",
               "published_at": "2026-11-08T14:03:55Z",
               "prerelease": false,
-              "downloads": 393
+              "downloads": 403
             },
             {
               "tag": "velero-0.2.0-alpha",
               "version": "0.2.0-alpha",
               "published_at": "2026-11-24T17:07:34Z",
               "prerelease": false,
-              "downloads": 80
+              "downloads": 88
             }
           ]
         },
         {
           "plugin": "volcano",
           "chart": false,
-          "approx_all_time_downloads": 389,
+          "approx_all_time_downloads": 390,
           "releases": [
             {
               "tag": "volcano-0.1.0-alpha",
@@ -1008,7 +1008,7 @@
               "version": "0.2.0-beta",
               "published_at": "2026-04-28T09:08:40Z",
               "prerelease": false,
-              "downloads": 373
+              "downloads": 374
             }
           ]
         }
